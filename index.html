@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Executive Café — Handcrafted coffee, seasonal pastries, and a space made for slow mornings and good conversations. Visit us in the heart of the city." />
+  <meta name="keywords" content="café, coffee shop, specialty coffee, espresso, croissants, brunch, executive café" />
+  <meta name="author" content="Executive Café" />
+  <meta property="og:title" content="Executive Café | Where Coffee Meets Comfort" />
+  <meta property="og:description" content="Handcrafted coffee and seasonal bites in a warm, unhurried space." />
+  <meta property="og:type" content="website" />
+  <title>Executive Café — Where Coffee Meets Comfort</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Lato:ital,wght@0,300;0,400;0,700;1,300&family=Petit+Formal+Script&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="ld-cup">
+      <div class="ld-steam"><span></span><span></span><span></span></div>
+      <div class="ld-body"></div>
+      <div class="ld-saucer"></div>
+    </div>
+    <p class="ld-text">Executive Café</p>
+  </div>
+
+  <!-- NAV -->
+  <header id="nav">
+    <div class="nav-wrap">
+      <a href="#home" class="nav-logo">
+        <span class="logo-script">Executive</span>
+        <span class="logo-word">CAFÉ</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">Our Story</a>
+        <a href="#menu">Menu</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Find Us</a>
+      </nav>
+
+      <a href="#menu" class="nav-cta">Order Now</a>
+
+      <button class="burger" id="burger" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="mob-menu" id="mobMenu">
+      <a href="#home"         class="mob-link">Home</a>
+      <a href="#about"        class="mob-link">Our Story</a>
+      <a href="#menu"         class="mob-link">Menu</a>
+      <a href="#testimonials" class="mob-link">Reviews</a>
+      <a href="#gallery"      class="mob-link">Gallery</a>
+      <a href="#contact"      class="mob-link">Find Us</a>
+      <a href="#menu"         class="mob-link mob-order">View Menu</a>
+    </div>
+  </header>
+
+  <!-- ════════════════════════════════
+       HERO
+  ═════════════════════════════════ -->
+  <section id="home" class="hero">
+    <div class="hero-img" id="heroBg">
+      <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1800&q=85"
+           alt="Executive Café interior — warm morning light over espresso cups" />
+    </div>
+    <div class="hero-wash"></div>
+
+    <div class="hero-copy">
+      <p class="hero-kicker sr-fade">est. 2017 · handcrafted daily</p>
+      <h1 class="hero-h1">
+        <span class="sr-up">Where Coffee</span>
+        <em class="sr-up d1">Meets Comfort</em>
+      </h1>
+      <p class="hero-sub sr-up d2">
+        Every cup poured with intention.<br>
+        Every seat made for staying a little longer.
+      </p>
+      <a href="#menu" class="btn-warm sr-up d3">Explore Our Menu</a>
+    </div>
+
+    <div class="hero-strip">
+      <span>Specialty Coffee</span>
+      <span aria-hidden="true">·</span>
+      <span>Seasonal Pastries</span>
+      <span aria-hidden="true">·</span>
+      <span>All-Day Brunch</span>
+      <span aria-hidden="true">·</span>
+      <span>Fresh & Local</span>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════
+       ABOUT
+  ═════════════════════════════════ -->
+  <section id="about" class="about">
+    <div class="about-photo-col sr-left">
+      <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=900&q=80"
+           alt="Barista crafting latte art at Executive Café" />
+      <div class="about-tag">
+        <span class="tag-num">7</span>
+        <span class="tag-txt">Years<br>Brewing</span>
+      </div>
+    </div>
+
+    <div class="about-words">
+      <p class="label sr-fade">— Our Story</p>
+      <h2 class="h2 sr-up">A place built<br>for <em>slow mornings</em></h2>
+      <p class="body-p sr-up">
+        Executive Café started as a small corner spot with three tables and a secondhand espresso machine. What we lacked in space we made up for in obsession — sourcing single-origin beans, testing recipes until they were exactly right, and making sure every person who walked in felt immediately at home.
+      </p>
+      <p class="body-p sr-up">
+        Seven years later, the coffee is still made the same way. By hand. With care. For you.
+      </p>
+      <div class="about-chips sr-up">
+        <div class="chip">
+          <strong>Single Origin</strong>
+          <p>Beans sourced from family farms in Colombia, Ethiopia &amp; Guatemala.</p>
+        </div>
+        <div class="chip">
+          <strong>Baked Fresh</strong>
+          <p>All pastries made in-house before 6 AM every morning.</p>
+        </div>
+        <div class="chip">
+          <strong>Community First</strong>
+          <p>10% of profits support local food banks. Always have, always will.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════
+       MENU
+  ═════════════════════════════════ -->
+  <section id="menu" class="menu">
+    <div class="container">
+      <div class="sec-head sr-up">
+        <p class="label">— Signature Items</p>
+        <h2 class="h2">Made with<br><em>real ingredients</em></h2>
+        <p class="sec-sub">A short menu done exceptionally well.</p>
+      </div>
+
+      <!-- Tabs -->
+      <div class="menu-tabs sr-up">
+        <button class="mtab active" data-tab="drinks">Drinks</button>
+        <button class="mtab" data-tab="food">Food</button>
+        <button class="mtab" data-tab="sweets">Sweets</button>
+      </div>
+
+      <!-- DRINKS -->
+      <div class="menu-grid active" id="drinks">
+        <article class="mcard sr-up">
+          <div class="mcard-img">
+            <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=500&q=80" alt="Espresso" />
+          </div>
+          <div class="mcard-body">
+            <div class="mcard-row">
+              <h3>Espresso</h3>
+              <span class="price">$3.50</span>
+            </div>
+            <p>Double shot, short pull. Bright, syrupy, with a hazelnut finish.</p>
+            <span class="badge">House Favourite</span>
+          </div>
+        </article>
+
+        <article class="mcard sr-up d1">
+          <div class="mcard-img">
+            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=500&q=80" alt="Cappuccino" />
+          </div>
+          <div class="mcard-body">
+            <div class="mcard-row">
+              <h3>Cappuccino</h3>
+              <span class="price">$5.00</span>
+            </div>
+            <p>Equal parts espresso, steamed milk, and microfoam. Classic done right.</p>
+          </div>
+        </article>
+
+        <article class="mcard sr-up d2">
+          <div class="mcard-img">
+            <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090b?w=500&q=80" alt="Cold Brew" />
+          </div>
+          <div class="mcard-body">
+            <div class="mcard-row">
+              <h3>Cold Brew</h3>
+              <span class="price">$6.00</span>
+            </div>
+            <p>18-hour steep. Smooth, low-acid, and dangerously drinkable.</p>
+            <span class="badge">Seasonal</span>
+          </div>
+        </article>
+
+        <article class="mcard sr-up d3">
+          <div class="mcard-img">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80" alt="Flat White" />
+          </div>
+          <div class="mcard-body">
+            <div class="mcard-row">
+              <h3>Flat White</h3>
+              <span class="price">$5.50</span>
+            </div>
+            <p>Ristretto base, velvety milk, minimal foam. The barista's choice.</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- FOOD -->
+      <div class="menu-grid" id="food">
+        <article class="mcard sr-up">
+          <div class="mcard-img">
+            <img src="https://images.unsplash.com/photo-1549007994-cb92caebd54b?w=500&q=80" alt="Butter Croissant" />
+          </div>
+          <div class="mcard-body">
+            <div class="mcard-row">
+              <h3>Butter Croissant</h3>
+              <span class="price">$4.50</span>
+            </div>
+            <p>Laminated with French butter. Shatteringly crisp outside, pillowy within.</p>
+            <span class="badge">Baked Daily</span>
+          </div>
+        </article>
+
+        <article class="mcard sr-up d1">
+          <div class="mcard-img">
+            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=500&q=80" alt="Pasta al Limone" />
+          </div>
+          <div class="mcard-body">
+            <div class="mcard-row">
+              <h3>Pasta al Limone</h3>
+              <span class="price">$14.00</span>
+            </div>
+            <p>Fresh tagliatelle, preserved lemon, ricotta, fresh herbs. Light &amp; bright.</p>
+          </div>
+        </article>
+
+        <article class="mcard sr-up d2">
+          <div class="mcard-img">
+            <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=500&q=80" alt="Avocado Toast" />
+          </div>
+          <div class="mcard-body">
+            <div class="mcard-row">
+              <h3>Avocado Toast</h3>
+              <span class="price">$11.00</span>
+            </div>
+            <p>Sourdough, smashed avo, chilli oil, dukkah, poached egg on request.</p>
+            <span class="badge">All Day</span>
+          </div>
+        </article>
+
+        <article class="mcard sr-up d3">
+          <div class="mcard-img">
+            <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=500&q=80" alt="Granola Bowl" />
+          </div>
+          <div class="mcard-body">
+            <div class="mcard-row">
+              <h3>Granola Bowl</h3>
+              <span class="price">$9.00</span>
+            </div>
+            <p>House-toasted oats, Greek yoghurt, seasonal fruit, honey drizzle.</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- SWEETS -->
+      <div class="menu-grid" id="sweets">
+        <article class="mcard sr-up">
+          <div class="mcard-img">
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500&q=80" alt="Lemon Tart" />
+          </div>
+          <div class="mcard-body">
+            <div class="mcard-row">
+              <h3>Lemon Tart</h3>
+              <span class="price">$7.00</span>
+            </div>
+            <p>Silky lemon curd, shortcrust pastry, meringue torched to order.</p>
+            <span class="badge">Chef's Pick</span>
+          </div>
+        </article>
+
+        <article class="mcard sr-up d1">
+          <div class="mcard-img">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500&q=80" alt="Layer Cake" />
+          </div>
+          <div class="mcard-body">
+            <div class="mcard-row">
+              <h3>Seasonal Layer Cake</h3>
+              <span class="price">$8.50</span>
+            </div>
+            <p>Changes weekly. Ask the counter what's on today.</p>
+          </div>
+        </article>
+
+        <article class="mcard sr-up d2">
+          <div class="mcard-img">
+            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=500&q=80" alt="Chocolate Pot" />
+          </div>
+          <div class="mcard-body">
+            <div class="mcard-row">
+              <h3>Chocolate Pot</h3>
+              <span class="price">$7.50</span>
+            </div>
+            <p>72% Valrhona ganache, fleur de sel, warm brioche soldiers.</p>
+          </div>
+        </article>
+
+        <article class="mcard sr-up d3">
+          <div class="mcard-img">
+            <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=500&q=80" alt="Cardamom Cookie" />
+          </div>
+          <div class="mcard-body">
+            <div class="mcard-row">
+              <h3>Cardamom Cookie</h3>
+              <span class="price">$3.00</span>
+            </div>
+            <p>Brown butter, cardamom, sea salt. Made in batches of twelve.</p>
+            <span class="badge">Limited</span>
+          </div>
+        </article>
+      </div>
+
+      <p class="menu-note sr-fade">Full menu &amp; allergen info available at the counter. Items subject to seasonal change.</p>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════
+       PARALLAX QUOTE
+  ═════════════════════════════════ -->
+  <section class="parallax-quote" id="parallaxQ">
+    <div class="pq-wash"></div>
+    <blockquote class="pq-inner sr-up">
+      <p>"The perfect cup doesn't rush.<br><em>Neither should you.</em>"</p>
+      <cite>— The Executive Café kitchen, 6 AM</cite>
+    </blockquote>
+  </section>
+
+  <!-- ════════════════════════════════
+       TESTIMONIALS
+  ═════════════════════════════════ -->
+  <section id="testimonials" class="testimonials">
+    <div class="container">
+      <div class="sec-head sr-up">
+        <p class="label">— Regulars Say</p>
+        <h2 class="h2">Heard at<br><em>table four</em></h2>
+      </div>
+
+      <div class="tslider sr-up">
+        <div class="ttrack" id="ttrack">
+
+          <div class="tslide">
+            <div class="tquote">
+              <span class="stars">★★★★★</span>
+              <p>"I've been coming every weekday for two years. The flat white is the best in the city — I say that having tried them all. The staff remember your name. This place is irreplaceable."</p>
+            </div>
+            <div class="tauthor">
+              <img src="https://randomuser.me/api/portraits/women/29.jpg" alt="Sophie M." />
+              <div>
+                <strong>Sophie M.</strong>
+                <span>Regular · 2 years</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tslide">
+            <div class="tquote">
+              <span class="stars">★★★★★</span>
+              <p>"Brought a client here for a meeting instead of a conference room and it was the best decision I made that month. The ambiance closed the deal. Coffee helps too."</p>
+            </div>
+            <div class="tauthor">
+              <img src="https://randomuser.me/api/portraits/men/52.jpg" alt="Raj K." />
+              <div>
+                <strong>Raj K.</strong>
+                <span>Business owner</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tslide">
+            <div class="tquote">
+              <span class="stars">★★★★★</span>
+              <p>"The lemon tart alone is worth crossing the city for. But then you taste the cold brew and you realise you're going to have to tell everyone you know about this place."</p>
+            </div>
+            <div class="tauthor">
+              <img src="https://randomuser.me/api/portraits/women/61.jpg" alt="Nadia T." />
+              <div>
+                <strong>Nadia T.</strong>
+                <span>Food writer</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tslide">
+            <div class="tquote">
+              <span class="stars">★★★★★</span>
+              <p>"I write here every Saturday morning. There's something about the light, the smell, the fact that nobody rushes you. Three chapters of my book exist because of this café."</p>
+            </div>
+            <div class="tauthor">
+              <img src="https://randomuser.me/api/portraits/men/38.jpg" alt="Leo B." />
+              <div>
+                <strong>Leo B.</strong>
+                <span>Author</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="tcontrols">
+          <button id="tPrev" aria-label="Previous review">←</button>
+          <div class="tdots" id="tdots"></div>
+          <button id="tNext" aria-label="Next review">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════
+       GALLERY
+  ═════════════════════════════════ -->
+  <section id="gallery" class="gallery">
+    <div class="container">
+      <div class="sec-head sr-up">
+        <p class="label">— Inside the Café</p>
+        <h2 class="h2">A glimpse of<br><em>our mornings</em></h2>
+      </div>
+    </div>
+
+    <div class="gal-grid sr-up">
+      <div class="gitem tall">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=700&q=80"
+             alt="Morning light through the café windows" />
+        <div class="gitem-caption">Morning Light</div>
+      </div>
+      <div class="gitem">
+        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=500&q=80"
+             alt="Fresh pastries on the counter" />
+        <div class="gitem-caption">Fresh Baked</div>
+      </div>
+      <div class="gitem">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500&q=80"
+             alt="Espresso being poured" />
+        <div class="gitem-caption">The Pour</div>
+      </div>
+      <div class="gitem wide">
+        <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=900&q=80"
+             alt="The café seating area" />
+        <div class="gitem-caption">Our Space</div>
+      </div>
+      <div class="gitem">
+        <img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=500&q=80"
+             alt="Latte art" />
+        <div class="gitem-caption">Latte Art</div>
+      </div>
+      <div class="gitem">
+        <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=500&q=80"
+             alt="Seasonal food plate" />
+        <div class="gitem-caption">Seasonal Plate</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════
+       CONTACT
+  ═════════════════════════════════ -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="sec-head sr-up">
+        <p class="label">— Come Find Us</p>
+        <h2 class="h2">We'd love to<br><em>see you here</em></h2>
+      </div>
+
+      <div class="contact-layout">
+
+        <div class="contact-form-side sr-left">
+          <form id="contactForm" novalidate>
+            <div class="frow">
+              <div class="fgroup">
+                <label for="cname">Your Name</label>
+                <input type="text" id="cname" name="name" placeholder="e.g. Sarah Collins" required />
+              </div>
+              <div class="fgroup">
+                <label for="cemail">Email Address</label>
+                <input type="email" id="cemail" name="email" placeholder="sarah@email.com" required />
+              </div>
+            </div>
+            <div class="fgroup">
+              <label for="csubject">Subject</label>
+              <select id="csubject" name="subject">
+                <option value="">What's this about?</option>
+                <option>General enquiry</option>
+                <option>Private event booking</option>
+                <option>Wholesale / wholesale coffee</option>
+                <option>Feedback</option>
+                <option>Something else</option>
+              </select>
+            </div>
+            <div class="fgroup">
+              <label for="cmsg">Your Message</label>
+              <textarea id="cmsg" name="message" rows="5"
+                placeholder="Tell us what's on your mind..."></textarea>
+            </div>
+            <button type="submit" class="btn-warm btn-full">Send Message</button>
+            <div class="form-thanks" id="formThanks">
+              ☕ Thank you — we'll write back within one working day.
+            </div>
+          </form>
+        </div>
+
+        <div class="contact-info-side sr-right">
+          <div class="info-row">
+            <span class="info-icon">📍</span>
+            <div>
+              <strong>Address</strong>
+              <p>22 Bloom Street<br>New York, NY 10013</p>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="info-icon">📞</span>
+            <div>
+              <strong>Phone</strong>
+              <p>+1 (212) 555-0162</p>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="info-icon">🕐</span>
+            <div>
+              <strong>Hours</strong>
+              <p>Mon – Fri: 7:00 AM – 6:00 PM<br>
+                 Sat – Sun: 8:00 AM – 5:00 PM</p>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="info-icon">✉</span>
+            <div>
+              <strong>Email</strong>
+              <p>hello@executivecafe.com</p>
+            </div>
+          </div>
+
+          <div class="map-box">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3023.687!2d-74.0060!3d40.7256!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2598f8f26fb7b%3A0x858c31f8bf7c5ec7!2sSoHo%2C%20New%20York%2C%20NY!5e0!3m2!1sen!2sus!4v1620000000002"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Executive Café map location">
+            </iframe>
+          </div>
+
+          <div class="socials-row">
+            <a href="#" class="soc" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="#" class="soc" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="#" class="soc" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════
+       FOOTER
+  ═════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="ft-brand">
+        <span class="nav-logo" style="font-size:1.1rem">
+          <span class="logo-script">Executive</span>
+          <span class="logo-word">CAFÉ</span>
+        </span>
+        <p>Small batch. Big heart.<br>Every cup, every day.</p>
+      </div>
+      <div class="ft-col">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#about">Our Story</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="ft-col">
+        <h4>Hours</h4>
+        <p>Mon – Fri<br><strong>7:00 AM – 6:00 PM</strong></p>
+        <p style="margin-top:.6rem">Sat – Sun<br><strong>8:00 AM – 5:00 PM</strong></p>
+      </div>
+      <div class="ft-col">
+        <h4>Contact</h4>
+        <p>22 Bloom Street<br>New York, NY 10013</p>
+        <p style="margin-top:.5rem">+1 (212) 555-0162</p>
+        <p>hello@executivecafe.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Executive Café. All rights reserved.</p>
+      <div class="ft-legal">
+        <a href="#">Privacy</a>
+        <a href="#">Accessibility</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/12125550162" class="wa-btn" target="_blank" rel="noopener"
+     aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+  </a>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
